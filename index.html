@@ -1,0 +1,524 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="noindex, nofollow" />
+  <title>قصة فطومي ❤️</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --pink-bg: #fff5f8;
+      --pink-soft: #fce4ec;
+      --pink-main: #f48fb1;
+      --sky-soft: #e3f2fd;
+      --sky-main: #64b5f6;
+      --sky-dark: #1976d2;
+      --white: #ffffff;
+      --red-accent: #ff1744;
+      --text-main: #2d2633;
+      --text-muted: #5f5766;
+      --shadow: 0 12px 35px rgba(244, 143, 177, 0.18);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Cairo', 'Tajawal', sans-serif;
+      background: linear-gradient(135deg, var(--pink-bg) 0%, var(--white) 50%, var(--sky-soft) 100%);
+      color: var(--text-main);
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+
+    /* Top Navigation Bar */
+    header {
+      background: rgba(255, 255, 255, 0.88);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid rgba(244, 143, 177, 0.25);
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      padding: 12px 16px;
+    }
+
+    .nav-container {
+      max-width: 960px;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      align-items: center;
+    }
+
+    .site-title {
+      font-size: 1.35rem;
+      font-weight: 800;
+      color: var(--text-main);
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .site-title span.heart {
+      color: var(--red-accent);
+    }
+
+    .tabs {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 8px;
+    }
+
+    .tab-btn {
+      background: var(--white);
+      border: 1.5px solid var(--pink-soft);
+      color: var(--text-muted);
+      padding: 6px 14px;
+      border-radius: 999px;
+      font-family: inherit;
+      font-size: 0.85rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.25s ease;
+    }
+
+    .tab-btn:hover {
+      border-color: var(--sky-main);
+      color: var(--sky-dark);
+    }
+
+    .tab-btn.active {
+      background: linear-gradient(135deg, var(--pink-main), var(--sky-main));
+      color: var(--white);
+      border-color: transparent;
+      box-shadow: 0 4px 12px rgba(100, 181, 246, 0.35);
+    }
+
+    /* Main Content */
+    main {
+      flex: 1;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 28px 16px 48px;
+    }
+
+    .page-card {
+      display: none;
+      width: 100%;
+      max-width: 780px;
+      background: var(--white);
+      border-radius: 28px;
+      padding: 32px 26px;
+      box-shadow: var(--shadow);
+      border: 1px solid rgba(255, 255, 255, 0.9);
+      text-align: center;
+      animation: fadeIn 0.45s ease;
+    }
+
+    .page-card.active {
+      display: block;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(14px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .badge {
+      display: inline-block;
+      background: var(--sky-soft);
+      color: var(--sky-dark);
+      padding: 5px 16px;
+      border-radius: 999px;
+      font-size: 0.88rem;
+      font-weight: 700;
+      margin-bottom: 14px;
+    }
+
+    .badge.pink {
+      background: var(--pink-soft);
+      color: #c2185b;
+    }
+
+    h1, h2 {
+      font-size: 1.85rem;
+      font-weight: 800;
+      margin-bottom: 16px;
+      color: var(--text-main);
+    }
+
+    .story-text {
+      font-size: 1.08rem;
+      line-height: 1.95;
+      color: var(--text-muted);
+      max-width: 620px;
+      margin: 0 auto 22px;
+    }
+
+    /* Image Frames */
+    .image-wrapper {
+      margin: 18px auto 22px;
+      max-width: 420px;
+      background: var(--white);
+      padding: 10px 10px 14px;
+      border-radius: 20px;
+      box-shadow: 0 8px 25px rgba(0, 0, 0, 0.07);
+      border: 2px solid var(--pink-soft);
+    }
+
+    .image-wrapper img {
+      width: 100%;
+      height: auto;
+      max-height: 440px;
+      object-fit: cover;
+      border-radius: 14px;
+      display: block;
+    }
+
+    .image-caption {
+      margin-top: 10px;
+      font-size: 0.9rem;
+      font-weight: 700;
+      color: #c2185b;
+    }
+
+    /* Live Counter */
+    .counter-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 10px;
+      max-width: 480px;
+      margin: 22px auto 26px;
+    }
+
+    .counter-box {
+      background: linear-gradient(180deg, var(--pink-bg), var(--sky-soft));
+      border-radius: 16px;
+      padding: 12px 6px;
+      border: 1px solid rgba(100, 181, 246, 0.25);
+    }
+
+    .counter-num {
+      font-size: 1.45rem;
+      font-weight: 800;
+      color: var(--red-accent);
+      display: block;
+    }
+
+    .counter-label {
+      font-size: 0.8rem;
+      color: var(--text-muted);
+      font-weight: 600;
+    }
+
+    /* Small Feature Cards (Page 3) */
+    .mini-cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+      gap: 12px;
+      margin: 20px auto 24px;
+      max-width: 560px;
+    }
+
+    .mini-card {
+      background: var(--pink-bg);
+      border: 1px solid var(--pink-soft);
+      padding: 12px;
+      border-radius: 16px;
+      font-weight: 700;
+      color: var(--text-main);
+      font-size: 0.95rem;
+    }
+
+    /* Divider (Page 5) */
+    .story-divider {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      background: var(--sky-soft);
+      color: var(--sky-dark);
+      padding: 6px 18px;
+      border-radius: 999px;
+      font-weight: 700;
+      font-size: 0.92rem;
+      margin-bottom: 16px;
+    }
+
+    /* Buttons */
+    .actions {
+      display: flex;
+      justify-content: center;
+      gap: 12px;
+      flex-wrap: wrap;
+      margin-top: 24px;
+    }
+
+    .btn {
+      padding: 11px 24px;
+      border-radius: 999px;
+      font-family: inherit;
+      font-size: 0.98rem;
+      font-weight: 700;
+      cursor: pointer;
+      border: none;
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .btn:hover {
+      transform: translateY(-2px);
+    }
+
+    .btn-primary {
+      background: linear-gradient(135deg, var(--pink-main), var(--sky-main));
+      color: var(--white);
+      box-shadow: 0 6px 18px rgba(244, 143, 177, 0.35);
+    }
+
+    .btn-accent {
+      background: var(--red-accent);
+      color: var(--white);
+      box-shadow: 0 6px 18px rgba(255, 23, 68, 0.25);
+    }
+
+    .btn-secondary {
+      background: var(--sky-soft);
+      color: var(--sky-dark);
+    }
+
+    /* Final Message Box */
+    .secret-message {
+      display: none;
+      margin: 22px auto 0;
+      max-width: 620px;
+      background: linear-gradient(135deg, var(--pink-bg), var(--white));
+      border: 2px solid var(--pink-main);
+      border-radius: 20px;
+      padding: 22px;
+      line-height: 2;
+      font-size: 1.05rem;
+      color: var(--text-main);
+      font-weight: 600;
+      animation: fadeIn 0.5s ease;
+    }
+
+    .secret-message.show {
+      display: block;
+    }
+
+    @media (max-width: 520px) {
+      .counter-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+      .page-card {
+        padding: 24px 18px;
+      }
+      h1, h2 {
+        font-size: 1.5rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="nav-container">
+      <div class="site-title">قصة فطومي <span class="heart">❤️</span></div>
+      <nav class="tabs" id="tabs">
+        <button class="tab-btn active" onclick="goToPage(0)">شميستي</button>
+        <button class="tab-btn" onclick="goToPage(1)">طفلتي</button>
+        <button class="tab-btn" onclick="goToPage(2)">دلوعتي</button>
+        <button class="tab-btn" onclick="goToPage(3)">أميرة الأميرات</button>
+        <button class="tab-btn" onclick="goToPage(4)">أحلى بنوتة</button>
+        <button class="tab-btn" onclick="goToPage(5)">بيتي ومستقبلي</button>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- الصفحة 1: البوابة (شميستي) -->
+    <section class="page-card active" id="page-0">
+      <span class="badge">26 / 12 / 2001 • اللطيفية</span>
+      <h1>شميستي....</h1>
+      <p class="story-text">
+        في منطقة يقال لها اللطيفية ... ممكن سموها بهذا الاسم لأن القدر كان يجهز فيها ولادة الطف بنوتة بالكون يوم 26/12/2001 تعاي نستكشف احتفالنا بهاليوم سوية.
+      </p>
+
+      <div class="image-wrapper">
+        <img src="images/1-latifiya.jpg" alt="ناحية اللطيفية" />
+      </div>
+
+      <div class="counter-grid" aria-label="عدّاد العمر">
+        <div class="counter-box">
+          <span class="counter-num" id="years">--</span>
+          <span class="counter-label">سنة</span>
+        </div>
+        <div class="counter-box">
+          <span class="counter-num" id="days">--</span>
+          <span class="counter-label">يوم</span>
+        </div>
+        <div class="counter-box">
+          <span class="counter-num" id="hours">--</span>
+          <span class="counter-label">ساعة</span>
+        </div>
+        <div class="counter-box">
+          <span class="counter-num" id="seconds">--</span>
+          <span class="counter-label">ثانية</span>
+        </div>
+      </div>
+
+      <div class="actions">
+        <button class="btn btn-primary" onclick="goToPage(1)">قصتنا ←</button>
+      </div>
+    </section>
+
+    <!-- الصفحة 2: الطفولة (طفلتي) -->
+    <section class="page-card" id="page-1">
+      <span class="badge pink">الفصل الأول • طفلتي</span>
+      <h2>بداية الحكاية</h2>
+      <div class="image-wrapper">
+        <img src="images/2-childhood.jpg" alt="فطوم الصغيرة" />
+        <div class="image-caption">فطوم الصغيرة . طاقة وفضول</div>
+      </div>
+      <p class="story-text">
+        فطوم وهي طفلة ... يملاها الفضول، والطاقة، والإبداع اللي ما يخلص. كانت الدنيا بالنسبة إلها لوحة كبيرة تحاول تكتشفها بطريقتها الخاصة.
+      </p>
+      <div class="actions">
+        <button class="btn btn-secondary" onclick="goToPage(0)">السابق</button>
+        <button class="btn btn-primary" onclick="goToPage(2)">التالي: المدرسة ←</button>
+      </div>
+    </section>
+
+    <!-- الصفحة 3: المدرسة (دلوعتي / بنيتي) -->
+    <section class="page-card" id="page-2">
+      <span class="badge">الفصل الثاني • دلوعتي وبنيتي</span>
+      <h2>ضحكات ساحة المدرسة</h2>
+      <div class="image-wrapper">
+        <img src="images/3-school.jpg" alt="فطوم بوقت المدرسة" />
+      </div>
+      <p class="story-text">
+        فطوم بوقت المدرسة ... وهي تسوي شعرها بأحلى خصايل، وتلبس أكثر الصدريات أناقة، تركض بساحة المدرسة بكل طاقة، وصوت ضحكاتها يملأ المكان.
+      </p>
+      <div class="mini-cards">
+        <div class="mini-card">1. أحلى خصايل</div>
+        <div class="mini-card">2. أكثر الصدريات أناقة</div>
+        <div class="mini-card">3. ضحكة تملي المكان</div>
+      </div>
+      <div class="actions">
+        <button class="btn btn-secondary" onclick="goToPage(1)">السابق</button>
+        <button class="btn btn-primary" onclick="goToPage(3)">التالي: التخرج ←</button>
+      </div>
+    </section>
+
+    <!-- الصفحة 4: التخرج (أميرة الأميرات) -->
+    <section class="page-card" id="page-3">
+      <span class="badge pink">الفصل الثالث . أميرة الأميرات</span>
+      <h2>التميز والتفوق</h2>
+      <div class="image-wrapper">
+        <img src="images/4-graduation.jpg" alt="شهادة تفوق وتخرج" />
+        <div class="image-caption">26/12 . فخر وإنجاز</div>
+      </div>
+      <p class="story-text">
+        فطوم وهي تتخرج من المدرسة بأحلى وأعلى الدرجات ... هنا بدأت ملامح الأميرة الطموحة تبين، والتفوق صار عنوانها.
+      </p>
+      <div class="actions">
+        <button class="btn btn-secondary" onclick="goToPage(2)">السابق</button>
+        <button class="btn btn-primary" onclick="goToPage(4)">التالي: الكلية ←</button>
+      </div>
+    </section>
+
+    <!-- الصفحة 5: الكلية واللقاء (أحلى بنوتة بالكون) -->
+    <section class="page-card" id="page-4">
+      <span class="badge">الفصل الرابع . أحلى بنوتة بالكون</span>
+      <h2>صيدلة مستنصرية... وأحلى صدفة</h2>
+      <div class="story-divider">قصتها وحدها ← قصتنا سوية</div>
+      <div class="image-wrapper">
+        <img src="images/5-pharmacy.jpg" alt="كلية الصيدلة الجامعة المستنصرية" />
+      </div>
+      <p class="story-text">
+        فطوم وهي بكلية صيدلة مستنصرية... تستمر رحلة الإبداع والجمال والتميز. و... أكيد التقيتيني بيها، هذا أحلى إنجاز بالرحلة كلها.
+      </p>
+      <div class="actions">
+        <button class="btn btn-secondary" onclick="goToPage(3)">السابق</button>
+        <button class="btn btn-primary" onclick="goToPage(5)">التالي: مستقبلنا ←</button>
+      </div>
+    </section>
+
+    <!-- الصفحة 6: ما بعد الكلية (حبيبتي وبيتي) -->
+    <section class="page-card" id="page-5">
+      <span class="badge pink">الفصل الخامس • حبيبتي وبيتي</span>
+      <h2>الفصول الجاية أحلى</h2>
+      <div class="image-wrapper">
+        <img src="images/6-future.jpg" alt="مستقبلنا سوية" />
+      </div>
+      <p class="story-text">
+        ومن بعد الكلية، كبرت علاقتنا وقوى تواصلنا أكثر، وصرت مو بس حبيبتي... صرت بيتي ومكاني الآمن. وإن شاء الله عن قريب جداً، حنخطب ونبني حياتنا سوية، ونبدأ فصول جديدة أحلى من كل اللي فات.
+      </p>
+
+      <div class="actions" style="margin-top: 12px;">
+        <button class="btn btn-accent" onclick="revealMessage()">جاهزة للرسالة الأخيرة؟</button>
+      </div>
+
+      <div class="secret-message" id="secretMsg">
+        كل عام وأنت بخير شميستي دلوعتي، أميرة الأميرات، بنيتي وطفلتي وأحلى بنوتة بالكون. الله يديمج إلي ويجمعنا بأقرب وقت على كل خير ويبعدنا عن كل شر. أنت جميلة بكل تفاصيلج، أنت رائعة بكل ما تعملين، تنورين المكان والدنيا كلها بضحكتج، تبهرينا بابداعات مالها مثيل، احبج فطومي، اتمنى ان تكونين دائما بخير ميخلص وسعادة وطمئنينة وصحة وكلشي حلو بالدنيا ، اسف على اي تقصير بدر مني او اي موقف سلبي، اتمنى اهديج الدنيا وما بيها ربي يجعلج من نصيبي، احبج بنيتي ..
+      </div>
+
+      <div class="actions">
+        <button class="btn btn-secondary" onclick="goToPage(4)">السابق</button>
+        <button class="btn btn-primary" onclick="goToPage(0)">العودة للبداية ↺</button>
+      </div>
+    </section>
+  </main>
+
+  <script>
+    function goToPage(index) {
+      document.querySelectorAll('.page-card').forEach((card, i) => {
+        card.classList.toggle('active', i === index);
+      });
+      document.querySelectorAll('.tab-btn').forEach((btn, i) => {
+        btn.classList.toggle('active', i === index);
+      });
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    function revealMessage() {
+      const msg = document.getElementById('secretMsg');
+      msg.classList.toggle('show');
+    }
+
+    function updateCounter() {
+      const birth = new Date('2001-12-26T00:00:00+03:00');
+      const now = new Date();
+      let years = now.getFullYear() - birth.getFullYear();
+      const lastBirthday = new Date(birth);
+      lastBirthday.setFullYear(now.getFullYear());
+      if (now < lastBirthday) {
+        years--;
+        lastBirthday.setFullYear(now.getFullYear() - 1);
+      }
+      const diffMs = Math.max(0, now - lastBirthday);
+      const totalSeconds = Math.floor(diffMs / 1000);
+      const days = Math.floor(totalSeconds / 86400);
+      const hours = Math.floor((totalSeconds % 86400) / 3600);
+      const seconds = totalSeconds % 60;
+
+      document.getElementById('years').textContent = years;
+      document.getElementById('days').textContent = days;
+      document.getElementById('hours').textContent = hours;
+      document.getElementById('seconds').textContent = seconds;
+    }
+
+    updateCounter();
+    setInterval(updateCounter, 1000);
+  </script>
+</body>
+</html>
