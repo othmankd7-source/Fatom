@@ -23,11 +23,7 @@
       --shadow: 0 12px 35px rgba(244, 143, 177, 0.18);
     }
 
-    * {
-      box-sizing: border-box;
-      margin: 0;
-      padding: 0;
-    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
 
     body {
       font-family: 'Cairo', 'Tajawal', sans-serif;
@@ -38,7 +34,6 @@
       flex-direction: column;
     }
 
-    /* Top Navigation Bar */
     header {
       background: rgba(255, 255, 255, 0.88);
       backdrop-filter: blur(12px);
@@ -67,9 +62,7 @@
       gap: 6px;
     }
 
-    .site-title span.heart {
-      color: var(--red-accent);
-    }
+    .site-title span.heart { color: var(--red-accent); }
 
     .tabs {
       display: flex;
@@ -91,10 +84,7 @@
       transition: all 0.25s ease;
     }
 
-    .tab-btn:hover {
-      border-color: var(--sky-main);
-      color: var(--sky-dark);
-    }
+    .tab-btn:hover { border-color: var(--sky-main); color: var(--sky-dark); }
 
     .tab-btn.active {
       background: linear-gradient(135deg, var(--pink-main), var(--sky-main));
@@ -103,7 +93,6 @@
       box-shadow: 0 4px 12px rgba(100, 181, 246, 0.35);
     }
 
-    /* Main Content */
     main {
       flex: 1;
       display: flex;
@@ -125,9 +114,7 @@
       animation: fadeIn 0.45s ease;
     }
 
-    .page-card.active {
-      display: block;
-    }
+    .page-card.active { display: block; }
 
     @keyframes fadeIn {
       from { opacity: 0; transform: translateY(14px); }
@@ -145,10 +132,7 @@
       margin-bottom: 14px;
     }
 
-    .badge.pink {
-      background: var(--pink-soft);
-      color: #c2185b;
-    }
+    .badge.pink { background: var(--pink-soft); color: #c2185b; }
 
     h1, h2 {
       font-size: 1.85rem;
@@ -165,7 +149,6 @@
       margin: 0 auto 22px;
     }
 
-    /* Image Frames */
     .image-wrapper {
       margin: 18px auto 22px;
       max-width: 420px;
@@ -192,7 +175,6 @@
       color: #c2185b;
     }
 
-    /* Live Counter */
     .counter-grid {
       display: grid;
       grid-template-columns: repeat(4, 1fr);
@@ -221,7 +203,6 @@
       font-weight: 600;
     }
 
-    /* Small Feature Cards (Page 3) */
     .mini-cards {
       display: grid;
       grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
@@ -240,7 +221,6 @@
       font-size: 0.95rem;
     }
 
-    /* Divider (Page 5) */
     .story-divider {
       display: inline-flex;
       align-items: center;
@@ -254,7 +234,6 @@
       margin-bottom: 16px;
     }
 
-    /* Buttons */
     .actions {
       display: flex;
       justify-content: center;
@@ -274,9 +253,7 @@
       transition: transform 0.2s ease, box-shadow 0.2s ease;
     }
 
-    .btn:hover {
-      transform: translateY(-2px);
-    }
+    .btn:hover { transform: translateY(-2px); }
 
     .btn-primary {
       background: linear-gradient(135deg, var(--pink-main), var(--sky-main));
@@ -290,12 +267,8 @@
       box-shadow: 0 6px 18px rgba(255, 23, 68, 0.25);
     }
 
-    .btn-secondary {
-      background: var(--sky-soft);
-      color: var(--sky-dark);
-    }
+    .btn-secondary { background: var(--sky-soft); color: var(--sky-dark); }
 
-    /* Final Message Box */
     .secret-message {
       display: none;
       margin: 22px auto 0;
@@ -311,20 +284,12 @@
       animation: fadeIn 0.5s ease;
     }
 
-    .secret-message.show {
-      display: block;
-    }
+    .secret-message.show { display: block; }
 
     @media (max-width: 520px) {
-      .counter-grid {
-        grid-template-columns: repeat(2, 1fr);
-      }
-      .page-card {
-        padding: 24px 18px;
-      }
-      h1, h2 {
-        font-size: 1.5rem;
-      }
+      .counter-grid { grid-template-columns: repeat(2, 1fr); }
+      .page-card { padding: 24px 18px; }
+      h1, h2 { font-size: 1.5rem; }
     }
   </style>
 </head>
@@ -345,48 +310,29 @@
   </header>
 
   <main>
-    <!-- الصفحة 1: البوابة (شميستي) -->
     <section class="page-card active" id="page-0">
       <span class="badge">26 / 12 / 2001 • اللطيفية</span>
       <h1>شميستي....</h1>
       <p class="story-text">
         في منطقة يقال لها اللطيفية ... ممكن سموها بهذا الاسم لأن القدر كان يجهز فيها ولادة الطف بنوتة بالكون يوم 26/12/2001 تعاي نستكشف احتفالنا بهاليوم سوية.
       </p>
-
       <div class="image-wrapper">
-        <img src="images/1-latifiya.jpg" alt="ناحية اللطيفية" />
+        <img src="./1-latifiya.jpg" alt="ناحية اللطيفية" />
       </div>
-
       <div class="counter-grid" aria-label="عدّاد العمر">
-        <div class="counter-box">
-          <span class="counter-num" id="years">--</span>
-          <span class="counter-label">سنة</span>
-        </div>
-        <div class="counter-box">
-          <span class="counter-num" id="days">--</span>
-          <span class="counter-label">يوم</span>
-        </div>
-        <div class="counter-box">
-          <span class="counter-num" id="hours">--</span>
-          <span class="counter-label">ساعة</span>
-        </div>
-        <div class="counter-box">
-          <span class="counter-num" id="seconds">--</span>
-          <span class="counter-label">ثانية</span>
-        </div>
+        <div class="counter-box"><span class="counter-num" id="years">--</span><span class="counter-label">سنة</span></div>
+        <div class="counter-box"><span class="counter-num" id="days">--</span><span class="counter-label">يوم</span></div>
+        <div class="counter-box"><span class="counter-num" id="hours">--</span><span class="counter-label">ساعة</span></div>
+        <div class="counter-box"><span class="counter-num" id="seconds">--</span><span class="counter-label">ثانية</span></div>
       </div>
-
-      <div class="actions">
-        <button class="btn btn-primary" onclick="goToPage(1)">قصتنا ←</button>
-      </div>
+      <div class="actions"><button class="btn btn-primary" onclick="goToPage(1)">قصتنا ←</button></div>
     </section>
 
-    <!-- الصفحة 2: الطفولة (طفلتي) -->
     <section class="page-card" id="page-1">
       <span class="badge pink">الفصل الأول • طفلتي</span>
       <h2>بداية الحكاية</h2>
       <div class="image-wrapper">
-        <img src="images/2-childhood.jpg" alt="فطوم الصغيرة" />
+        <img src="./2-childhood.jpg" alt="فطوم الصغيرة" />
         <div class="image-caption">فطوم الصغيرة . طاقة وفضول</div>
       </div>
       <p class="story-text">
@@ -398,12 +344,11 @@
       </div>
     </section>
 
-    <!-- الصفحة 3: المدرسة (دلوعتي / بنيتي) -->
     <section class="page-card" id="page-2">
       <span class="badge">الفصل الثاني • دلوعتي وبنيتي</span>
       <h2>ضحكات ساحة المدرسة</h2>
       <div class="image-wrapper">
-        <img src="images/3-school.jpg" alt="فطوم بوقت المدرسة" />
+        <img src="./3-school.jpg" alt="فطوم بوقت المدرسة" />
       </div>
       <p class="story-text">
         فطوم بوقت المدرسة ... وهي تسوي شعرها بأحلى خصايل، وتلبس أكثر الصدريات أناقة، تركض بساحة المدرسة بكل طاقة، وصوت ضحكاتها يملأ المكان.
@@ -419,12 +364,11 @@
       </div>
     </section>
 
-    <!-- الصفحة 4: التخرج (أميرة الأميرات) -->
     <section class="page-card" id="page-3">
       <span class="badge pink">الفصل الثالث . أميرة الأميرات</span>
       <h2>التميز والتفوق</h2>
       <div class="image-wrapper">
-        <img src="images/4-graduation.jpg" alt="شهادة تفوق وتخرج" />
+        <img src="./4-graduation.jpg" alt="شهادة تفوق وتخرج" />
         <div class="image-caption">26/12 . فخر وإنجاز</div>
       </div>
       <p class="story-text">
@@ -436,13 +380,12 @@
       </div>
     </section>
 
-    <!-- الصفحة 5: الكلية واللقاء (أحلى بنوتة بالكون) -->
     <section class="page-card" id="page-4">
       <span class="badge">الفصل الرابع . أحلى بنوتة بالكون</span>
       <h2>صيدلة مستنصرية... وأحلى صدفة</h2>
       <div class="story-divider">قصتها وحدها ← قصتنا سوية</div>
       <div class="image-wrapper">
-        <img src="images/5-pharmacy.jpg" alt="كلية الصيدلة الجامعة المستنصرية" />
+        <img src="./5-pharmacy.jpg" alt="كلية الصيدلة الجامعة المستنصرية" />
       </div>
       <p class="story-text">
         فطوم وهي بكلية صيدلة مستنصرية... تستمر رحلة الإبداع والجمال والتميز. و... أكيد التقيتيني بيها، هذا أحلى إنجاز بالرحلة كلها.
@@ -453,25 +396,21 @@
       </div>
     </section>
 
-    <!-- الصفحة 6: ما بعد الكلية (حبيبتي وبيتي) -->
     <section class="page-card" id="page-5">
       <span class="badge pink">الفصل الخامس • حبيبتي وبيتي</span>
       <h2>الفصول الجاية أحلى</h2>
       <div class="image-wrapper">
-        <img src="images/6-future.jpg" alt="مستقبلنا سوية" />
+        <img src="./6-future.jpg" alt="مستقبلنا سوية" />
       </div>
       <p class="story-text">
         ومن بعد الكلية، كبرت علاقتنا وقوى تواصلنا أكثر، وصرت مو بس حبيبتي... صرت بيتي ومكاني الآمن. وإن شاء الله عن قريب جداً، حنخطب ونبني حياتنا سوية، ونبدأ فصول جديدة أحلى من كل اللي فات.
       </p>
-
       <div class="actions" style="margin-top: 12px;">
         <button class="btn btn-accent" onclick="revealMessage()">جاهزة للرسالة الأخيرة؟</button>
       </div>
-
       <div class="secret-message" id="secretMsg">
         كل عام وأنت بخير شميستي دلوعتي، أميرة الأميرات، بنيتي وطفلتي وأحلى بنوتة بالكون. الله يديمج إلي ويجمعنا بأقرب وقت على كل خير ويبعدنا عن كل شر. أنت جميلة بكل تفاصيلج، أنت رائعة بكل ما تعملين، تنورين المكان والدنيا كلها بضحكتج، تبهرينا بابداعات مالها مثيل، احبج فطومي، اتمنى ان تكونين دائما بخير ميخلص وسعادة وطمئنينة وصحة وكلشي حلو بالدنيا ، اسف على اي تقصير بدر مني او اي موقف سلبي، اتمنى اهديج الدنيا وما بيها ربي يجعلج من نصيبي، احبج بنيتي ..
       </div>
-
       <div class="actions">
         <button class="btn btn-secondary" onclick="goToPage(4)">السابق</button>
         <button class="btn btn-primary" onclick="goToPage(0)">العودة للبداية ↺</button>
@@ -481,42 +420,25 @@
 
   <script>
     function goToPage(index) {
-      document.querySelectorAll('.page-card').forEach((card, i) => {
-        card.classList.toggle('active', i === index);
-      });
-      document.querySelectorAll('.tab-btn').forEach((btn, i) => {
-        btn.classList.toggle('active', i === index);
-      });
+      document.querySelectorAll('.page-card').forEach((card, i) => card.classList.toggle('active', i === index));
+      document.querySelectorAll('.tab-btn').forEach((btn, i) => btn.classList.toggle('active', i === index));
       window.scrollTo({ top: 0, behavior: 'smooth' });
     }
-
-    function revealMessage() {
-      const msg = document.getElementById('secretMsg');
-      msg.classList.toggle('show');
-    }
-
+    function revealMessage() { document.getElementById('secretMsg').classList.toggle('show'); }
     function updateCounter() {
       const birth = new Date('2001-12-26T00:00:00+03:00');
       const now = new Date();
       let years = now.getFullYear() - birth.getFullYear();
       const lastBirthday = new Date(birth);
       lastBirthday.setFullYear(now.getFullYear());
-      if (now < lastBirthday) {
-        years--;
-        lastBirthday.setFullYear(now.getFullYear() - 1);
-      }
+      if (now < lastBirthday) { years--; lastBirthday.setFullYear(now.getFullYear() - 1); }
       const diffMs = Math.max(0, now - lastBirthday);
       const totalSeconds = Math.floor(diffMs / 1000);
-      const days = Math.floor(totalSeconds / 86400);
-      const hours = Math.floor((totalSeconds % 86400) / 3600);
-      const seconds = totalSeconds % 60;
-
       document.getElementById('years').textContent = years;
-      document.getElementById('days').textContent = days;
-      document.getElementById('hours').textContent = hours;
-      document.getElementById('seconds').textContent = seconds;
+      document.getElementById('days').textContent = Math.floor(totalSeconds / 86400);
+      document.getElementById('hours').textContent = Math.floor((totalSeconds % 86400) / 3600);
+      document.getElementById('seconds').textContent = totalSeconds % 60;
     }
-
     updateCounter();
     setInterval(updateCounter, 1000);
   </script>
